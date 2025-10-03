@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario</title>
+    <link rel="stylesheet" href="styles.css"> <!-- ANDRES FELIPE QUIÑONEZ -->
+</head>
+<body>
+    <div class="container">
+        <h2>📦 Agregar Producto</h2>
+        <input type="text" id="productoInput" placeholder="Nombre del producto">
+        <input type="number" id="cantidadInput" placeholder="Cantidad" min="1">
+        <select id="categoriaInput">
+            <option value="Electrónica">Electrónica</option>
+            <option value="Alimentos">Alimentos</option>
+            <option value="Ropa">Ropa</option>
+            <option value="Hogar">Hogar</option>
+        </select>
+        <button class="btn" onclick="agregarProducto()">Agregar</button>
+
+        <div class="lista-container">
+            <h3>📝 Inventario:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Categoría</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaProductos"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
